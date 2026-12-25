@@ -136,20 +136,20 @@ def make_og_card():
                        bracket_color=(96, 165, 250))
 
     # Kicker
-    kicker = "FINAL-YEAR COMPUTER SCIENCE CO-OP"
+    kicker = "COMPUTER SCIENCE · GRADUATING APRIL 2027"
     d.text((72, 200), kicker, fill=(96, 165, 250), font=_f(24))
 
     # Name
     d.text((72, 244), "Zohaib Rahim", fill=(243, 246, 250), font=_f(96))
 
     # Tagline
-    d.text((72, 360), "Practical technology for real operational needs.", fill=(200, 210, 225), font=_f(34, bold=False))
+    d.text((72, 360), "I build dashboards, automation and software that solve operational problems.", fill=(200, 210, 225), font=_f(28, bold=False))
 
     # Availability
-    d.text((72, 414), "Winter 2027 co-op · Full-time from May 2027", fill=(96, 165, 250), font=_f(26))
+    d.text((72, 414), "Full-time new grad roles from May 2027 · Open to relocating across Canada", fill=(96, 165, 250), font=_f(26))
 
     # Pill row
-    pills = ["Data & Analytics", "Digital Transformation", "Full-Stack Engineering"]
+    pills = ["Data & BI Analysis", "Business Systems", "Software Development"]
     pill_font = _f(20)
     px_start = 72
     py = 470

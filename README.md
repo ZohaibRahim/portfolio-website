@@ -1,12 +1,12 @@
 # Zohaib Rahim — Portfolio Site
 
-Static, framework-free portfolio for Zohaib Rahim, a final-year BSc Computer Science (Co-op) student at UNBC.
+Static, framework-free portfolio for Zohaib Rahim, a BSc Computer Science student at UNBC graduating April 2027, with co-op experience in analytics and business systems.
 
 **Live:** [zohaibrahim.vercel.app](https://zohaibrahim.vercel.app)
 
 ![Portfolio hero — Zohaib Rahim, Building Better Systems](scripts/screenshots/readme-hero.png)
 
-Graduating April 2027 · **Winter 2027 co-op · Full-time from May 2027** — analytics engineering, business systems, and product-focused software engineering roles.
+Graduating April 2027 · **Full-time new grad roles from May 2027** · open to relocating across Canada — data/BI analyst, business systems analyst, software developer and project coordinator roles.
 
 ---
 
@@ -24,8 +24,8 @@ Graduating April 2027 · **Winter 2027 co-op · Full-time from May 2027** — an
 
 - **Hero** — static tagline with a CSS-only reveal, résumé and work CTAs, availability line, headshot card with metric chips.
 - **Organization strip** — PHSA, AKU, UNBC, Roshtay, JDC West.
-- **Project portfolio** — 18 projects across three tabs (Data & BI: 6, Business Systems: 4, Software: 8); 9 are featured and the rest sit in a collapsed, keyboard-accessible "More work" `<details>` section on each tab. Each opens an accessible case-study modal with Overview, results, Approach, My Contribution, Design Decision, technologies and evidence links. Modals without a real screenshot show no media slot.
-- **Professional experience** — Roshtay (founder), Aga Khan University, PHSA.
+- **Project portfolio** — 20 projects across three tabs (Data & BI: 8, Business Systems: 4, Software: 8); 11 are featured and the rest sit in a collapsed, keyboard-accessible "More work" `<details>` section on each tab. Each opens an accessible case-study modal with Overview, results, Approach, My Contribution, Design Decision, technologies and evidence links. Modals without a real screenshot show no media slot.
+- **Professional experience** — Pinar's Honey & Dry Fruits (data & automation analyst internship), Roshtay (founder, demo applications only), Aga Khan University, PHSA.
 - **About** — Education, Location and Availability cards; Skills, Education, Certificates and Leadership tabs.
 - **JDC West 2026** — 1st place, Business Technology Management, with verification links.
 - **Contact and footer**, plus a custom `404.html`.
