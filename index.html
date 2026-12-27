@@ -78,6 +78,7 @@
        layout token (nav bar, main padding, hero fit, anchor scroll) follows. */
     --nav-h: 5rem;
 
+    --pinar-primary: #8A5300; --pinar-secondary: #B8860B;
     --phsa-primary: #176B3A; --phsa-secondary: #2E3192;
     --aku-primary: #00843D; --aku-secondary: #2B2B2B;
     --unbc-primary: #035642; --unbc-secondary: #7A5A00;
@@ -101,7 +102,9 @@
          UNBC   → gold accent #EFCE21 (their signature green would blur with
                                        PHSA/AKU in dark; gold differentiates)
          Roshtay→ their teal-blue        → bright cyan-blue #5AC8E8
-         JDC    → their navy #263F7D     → periwinkle #7DA5F7 */
+         JDC    → their navy #263F7D     → periwinkle #7DA5F7
+         Pinar  → honey amber #8A5300    → light honey #F2B544 */
+    --pinar-primary: #F2B544; --pinar-secondary: #E08A3C;
     --phsa-primary: #2ED498; --phsa-secondary: #F0C620;
     --aku-primary:  #3FDA7A; --aku-secondary:  #C89B4A;
     --unbc-primary: #F5D64C; --unbc-secondary: #5DA13F;
@@ -136,6 +139,7 @@
     width: 0; height: 2px; transition: width 0.4s ease;
   }
   .org-tag:hover::after { width: 100%; }
+  .org-pinar { color: var(--pinar-primary); } .org-pinar::after { background-color: var(--pinar-secondary); }
   .org-phsa { color: var(--phsa-primary); } .org-phsa::after { background-color: var(--phsa-secondary); }
   .org-aku { color: var(--aku-primary); } .org-aku::after { background-color: var(--aku-secondary); }
   .org-unbc { color: var(--unbc-primary); } .org-unbc::after { background-color: var(--unbc-secondary); }
@@ -560,6 +564,10 @@
       <span class="text-text-muted-light dark:text-text-secondary-dark font-label-technical text-[11px] uppercase tracking-[0.3em] font-bold">EXPERIENCE AND WORK ASSOCIATED WITH</span>
     </div>
     <div class="org-strip">
+      <div class="flex flex-col items-center group relative">
+        <span class="org-tag org-pinar font-headline-card font-extrabold tracking-tighter text-2xl">Pinar</span>
+        <span class="mt-2 text-[11px] font-bold uppercase tracking-widest text-center transition-all duration-300 md:absolute md:top-full md:opacity-0 md:group-hover:opacity-100 md:translate-y-1 md:group-hover:translate-y-0 md:whitespace-nowrap" style="color: var(--pinar-primary);">Data &amp; Automation Analyst (Internship)</span>
+      </div>
       <div class="flex flex-col items-center group relative">
         <span class="org-tag org-phsa font-headline-card font-extrabold tracking-tighter text-2xl">PHSA</span>
         <span class="mt-2 text-[11px] font-bold uppercase tracking-widest text-center transition-all duration-300 md:absolute md:top-full md:opacity-0 md:group-hover:opacity-100 md:translate-y-1 md:group-hover:translate-y-0 md:whitespace-nowrap text-phsa-primary" style="color: var(--phsa-primary);">Provincial Health Services Authority</span>

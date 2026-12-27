@@ -23,7 +23,7 @@ Graduating April 2027 · **Full-time new grad roles from May 2027** · open to r
 ## Site contents
 
 - **Hero** — static tagline with a CSS-only reveal, résumé and work CTAs, availability line, headshot card with metric chips.
-- **Organization strip** — PHSA, AKU, UNBC, Roshtay, JDC West.
+- **Organization strip** — Pinar, PHSA, AKU, UNBC, Roshtay, JDC West.
 - **Project portfolio** — 20 projects across three tabs (Data & BI: 8, Business Systems: 4, Software: 8); 11 are featured and the rest sit in a collapsed, keyboard-accessible "More work" `<details>` section on each tab. Each opens an accessible case-study modal with Overview, results, Approach, My Contribution, Design Decision, technologies and evidence links. Modals without a real screenshot show no media slot.
 - **Professional experience** — Pinar's Honey & Dry Fruits (data & automation analyst internship), Roshtay (founder, demo applications only), Aga Khan University, PHSA.
 - **About** — Education, Location and Availability cards; Skills, Education, Certificates and Leadership tabs.
